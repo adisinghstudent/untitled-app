@@ -1,0 +1,31 @@
+[project]
+name = "untitled-app"
+version = "0.1.0"
+description = "A professional and modular Python command-line utility with rich terminal UI and logging"
+readme = "README.md"
+authors = [
+    { name = "Adi Singh", email = "adi@ara.so" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "rich>=13.7.0",
+    "typer>=0.12.3",
+    "pydantic>=2.7.0",
+    "pyyaml>=6.0.1",
+]
+
+[project.scripts]
+untitled-app = "untitled_app.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.11.8,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=4.1.0",
+    "black>=24.0.0",
+    "isort>=5.13.0",
+    "mypy>=1.9.0",
+]
